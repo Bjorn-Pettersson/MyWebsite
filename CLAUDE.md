@@ -6,10 +6,9 @@ Bjorn's portfolio, https://bjornpettersson.dev. Plain HTML with no build step. `
 
 ## Commands
 - `make check`: the checks. Issue #2 adds it.
-- `bash scripts/should-build.sh; echo $?`: 0 means Vercel skips the build, 1 means it builds.
 
 ## Release
-Vercel publishes main only when `RELEASE` changed in the newest commit (`vercel.json`, `scripts/should-build.sh`). Other merges don't go live.
+Vercel publishes main only when `RELEASE` changed in the newest commit (`ignoreCommand` in `vercel.json`: exit 0 skips the build, 1 builds). Other merges don't go live.
 
 Release only after Bjorn approves a release gate (#3 or #7): put the date and gate number in `RELEASE` in a PR of its own, merge it, then check that the live page matches `index.html`.
 
