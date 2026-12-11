@@ -1,0 +1,3 @@
+{
+  "ignoreCommand": "sh scripts/should-build.sh"
+}
